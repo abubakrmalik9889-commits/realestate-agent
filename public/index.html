@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Agency - AI Chat Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .feature {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .feature p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 16px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .cta:hover {
+            transform: translateY(-2px);
+        }
+
+        .chat-widget-info {
+            background: #e8f4f8;
+            border: 1px solid #a0d5e0;
+            color: #0c5460;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        .chat-widget-info strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🏠 Real Estate AI Chat Agent</h1>
+        <p class="subtitle">Enterprise-Grade AI Assistant for Real Estate Agencies</p>
+
+        <div class="features">
+            <div class="feature">
+                <h3>⚡ Instant Responses</h3>
+                <p>24/7 AI-powered chat agent responds to inquiries instantly.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🎯 Lead Capture</h3>
+                <p>Automatically qualify visitors and capture contact information.</p>
+            </div>
+
+            <div class="feature">
+                <h3>📅 Appointment Booking</h3>
+                <p>Schedule property visits and consultations directly through chat.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🏪 Multi-Tenant SaaS</h3>
+                <p>Designed for multiple agencies with separate branding and data.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🔒 Enterprise Security</h3>
+                <p>Rate limiting, input validation, and stable error handling.</p>
+            </div>
+
+            <div class="feature">
+                <h3>📊 Analytics Ready</h3>
+                <p>Track leads, bookings, and conversion metrics per agency.</p>
+            </div>
+        </div>
+
+        <button class="cta">Start Free Trial</button>
+
+        <div class="chat-widget-info">
+            <strong>💬 Chat Widget Active</strong>
+            Look for the chat button in the bottom-right corner of the page. Click it to start a conversation with our
+            AI real estate consultant!
+        </div>
+    </div>
+
+    <!-- Load the AI Chat Widget -->
+    <script src="/widget.js" data-agency-id="agency_001"></script>
+</body>
+
+</html>

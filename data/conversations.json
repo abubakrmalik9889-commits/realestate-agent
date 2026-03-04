@@ -1,0 +1,44 @@
+{
+  "235049ec-3063-41a2-abf0-ff26f6322fd9": [
+    {
+      "role": "user",
+      "content": "hy",
+      "timestamp": "2026-03-04T04:13:04.610Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I'm Sarah Chen from Your Real Estate Agency. How can I help you today?",
+      "timestamp": "2026-03-04T04:13:04.610Z"
+    },
+    {
+      "role": "user",
+      "content": "kia hal h",
+      "timestamp": "2026-03-04T04:13:23.154Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Kiai hola! How can I assist you today?",
+      "timestamp": "2026-03-04T04:13:23.154Z"
+    },
+    {
+      "role": "user",
+      "content": "booking form",
+      "timestamp": "2026-03-04T04:14:49.750Z"
+    },
+    {
+      "role": "assistant",
+      "content": "I see you're looking for a specific property. Could you please tell me which part of the city or neighborhood interests you most, and what type of property would be ideal (e.g., single-family home, condo, rental)?",
+      "timestamp": "2026-03-04T04:14:49.750Z"
+    },
+    {
+      "role": "user",
+      "content": "lead form",
+      "timestamp": "2026-03-04T04:15:18.937Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Sure thing! I can help with that. Do you have any preferred contact information like a name or email address?",
+      "timestamp": "2026-03-04T04:15:18.937Z"
+    }
+  ]
+}

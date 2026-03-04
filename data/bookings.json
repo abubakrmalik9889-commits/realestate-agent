@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fb3ea382-e576-4b6c-b8d6-062006f91ed9",
+    "leadId": "5c95a036-9482-4dd9-a978-a920732a300b",
+    "leadName": "Crash Test",
+    "propertyIds": [
+      "DHA House 12"
+    ],
+    "property": "DHA House 12",
+    "date": "2026-03-08",
+    "time": "11:30",
+    "datetime": "2026-03-08T06:30:00.000Z",
+    "type": "property_visit",
+    "agencyId": "agency_001",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-03-04T04:10:19.249Z",
+    "updatedAt": "2026-03-04T04:10:19.249Z"
+  },
+  {
+    "id": "af2223cf-ec6f-4eb3-be7f-16da80c82f7b",
+    "leadId": "2ec0c3ec-e8a1-460c-a15f-938da144ee83",
+    "leadName": "Final Test",
+    "propertyIds": [],
+    "property": "General inquiry",
+    "date": "2026-03-10",
+    "time": "12:00",
+    "datetime": "2026-03-10T07:00:00.000Z",
+    "type": "consultation_call",
+    "agencyId": "agency_001",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-03-04T04:11:41.472Z",
+    "updatedAt": "2026-03-04T04:11:41.472Z"
+  },
+  {
+    "id": "ee094563-6a7a-4ff3-a983-a55198c13c3e",
+    "leadId": "43701a54-071e-4ed3-95af-6490062673d1",
+    "leadName": "ab",
+    "propertyIds": [],
+    "property": "General inquiry",
+    "date": "2026-03-10",
+    "time": "09:09",
+    "datetime": "2026-03-10T04:09:00.000Z",
+    "type": "consultation_call",
+    "agencyId": "agency_001",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-03-04T04:16:10.034Z",
+    "updatedAt": "2026-03-04T04:16:10.034Z"
+  },
+  {
+    "id": "97e9c280-ef62-4d8b-9993-13fd3233dec1",
+    "leadId": "fef62e36-48c6-44fe-ae08-3fb9bf7598c3",
+    "leadName": "Booking Mail Test",
+    "propertyIds": [],
+    "property": "General inquiry",
+    "date": "2026-03-11",
+    "time": "16:00",
+    "datetime": "2026-03-11T11:00:00.000Z",
+    "type": "consultation_call",
+    "agencyId": "agency_001",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-03-04T04:21:16.803Z",
+    "updatedAt": "2026-03-04T04:21:16.803Z"
+  }
+]
